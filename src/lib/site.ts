@@ -43,7 +43,7 @@ export const sitePages: SitePage[] = [
   {
     path: '/contact',
     title: '문의하기',
-    description: '청안메디칼 피부미용 의료장비 도입, 시연, 견적 문의. 전화 031-217-6813',
+    description: '청안메디칼 피부미용 의료장비 도입, 시연, 견적 문의. 전화 031-5186-6247',
     changeFrequency: 'monthly',
     priority: 0.8,
   },

@@ -25,7 +25,7 @@ export default function RootLayout({
     url: siteConfig.url,
     logo: absoluteUrl('/images/favicon.png'),
     email: 'chungan@chungancorp.com',
-    telephone: '+82-31-217-6813',
+    telephone: '+82-31-5186-6247',
     address: {
       '@type': 'PostalAddress',
       streetAddress: '학동로3길 27, 2층 일부',

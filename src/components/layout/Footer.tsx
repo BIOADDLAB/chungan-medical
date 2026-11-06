@@ -53,7 +53,7 @@ export default function Footer() {
               chungan@chungancorp.com
             </h3>
             <p className="text-white/70 mb-2 font-inter text-sm">
-              <span className="text-white/50 mr-2">TEL</span> 031-217-6813
+              <span className="text-white/50 mr-2">TEL</span> 031-5186-6247
             </p>
             <p className="text-white/70 mb-2 font-inter text-sm">
               <span className="text-white/50 mr-2">PHONE</span> 010-5115-6293
