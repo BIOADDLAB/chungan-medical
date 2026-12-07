@@ -29,7 +29,6 @@ export default function ContactPage() {
     'CELLINEW',
     'V-RO ADVANCE',
     'MIGLOW',
-    'Terratalk'
   ];
 
   const handleInputChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
